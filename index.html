@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d18">
+<title>Avisspotify - Temporary Mail</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#090d18;color:#f4f6ff;
+ font-family:Arial,sans-serif;min-height:100vh;
+}
+header{
+ padding:22px 7%;display:flex;justify-content:space-between;
+ align-items:center;border-bottom:1px solid #20283a;
+}
+.logo{font-size:23px;font-weight:800;color:#8b7cff}
+.logo span{color:white}
+.tag{font-size:12px;color:#aaa}
+main{max-width:850px;margin:65px auto;padding:20px}
+.hero{text-align:center;margin-bottom:35px}
+.hero h1{font-size:36px;margin:10px 0}
+.hero h1 span{color:#8b7cff}
+.hero p{color:#9ba6bd;line-height:1.7}
+.card{
+ background:#121a2b;border:1px solid #27334c;
+ border-radius:17px;padding:25px;margin-bottom:20px;
+}
+.label{font-size:13px;color:#aab5cc;margin-bottom:15px}
+.email{
+ background:#0b1220;border:1px solid #35415b;
+ border-radius:10px;padding:16px;display:flex;
+ justify-content:space-between;align-items:center;gap:10px;
+ overflow-wrap:anywhere;
+}
+#address{color:#a99aff;font-weight:bold;font-size:15px}
+button{
+ border:0;border-radius:9px;padding:13px 18px;
+ background:#7865ed;color:white;font-weight:bold;
+ cursor:pointer;
+}
+button:disabled{opacity:.5;cursor:not-allowed}
+.actions{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.actions button:last-child{background:#27344c}
+.notice{
+ margin-top:17px;padding:13px;border-radius:9px;
+ background:#302817;color:#f3d58c;font-size:12px;line-height:1.6;
+}
+.inbox-title{display:flex;justify-content:space-between;align-items:center}
+.inbox-title h2{font-size:19px}
+.empty{text-align:center;padding:35px 10px;color:#8995ac}
+.empty .symbol{font-size:35px;margin-bottom:12px}
+footer{text-align:center;color:#738099;font-size:12px;padding:25px}
+footer a{color:#a99aff}
+@media(max-width:600px){
+ main{margin:30px auto;padding:15px}
+ .hero h1{font-size:29px}
+ .card{padding:18px}
+ header{padding:18px}
+ #address{font-size:13px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">Avis<span>spotify</span></div>
+ <div class="tag">TEMP MAIL</div>
+</header>
+
+<main>
+ <section class="hero">
+  <h1>Email Sementara <span>Gratis</span></h1>
+  <p>Lindungi alamat email pribadi Anda dengan layanan
+  email sementara yang praktis dan mudah digunakan.</p>
+ </section>
+
+ <section class="card">
+  <div class="label">ALAMAT EMAIL SEMENTARA</div>
+  <div class="email">
+   <span id="address">Belum tersedia</span>
+   <button id="copy" disabled>Salin</button>
+  </div>
+  <div class="actions">
+   <button disabled>Buat Email</button>
+   <button disabled>Refresh Inbox</button>
+  </div>
+  <div class="notice">
+   Tampilan awal sedang disiapkan. Layanan email belum
+   terhubung, sehingga belum dapat membuat alamat atau
+   menerima pesan sungguhan.
+  </div>
+ </section>
+
+ <section class="card">
+  <div class="inbox-title">
+   <h2>Kotak Masuk</h2>
+   <span class="tag">INBOX</span>
+  </div>
+  <div class="empty">
+   <div class="symbol">✉️</div>
+   <strong>Belum ada pesan</strong>
+   <p>Pesan yang masuk nantinya akan muncul di sini.</p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ © 2026 Avisspotify. All rights reserved.
+</footer>
+</body>
+</html>
